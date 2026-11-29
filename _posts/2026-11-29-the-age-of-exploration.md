@@ -1,10 +1,10 @@
 ---
 layout: post
 title: "the age of exploration"
-image: /images/bruegel-carrack.jpg
+image: /images/vroom-return-1599.jpg
 ---
 
-![A carrack under sail, Pieter Bruegel the Elder, 1558](/images/bruegel-carrack.jpg)
+![The Return to Amsterdam of the Second Expedition to the East Indies, Hendrick Cornelisz Vroom, 1599](/images/vroom-return-1599.jpg)
 
 Everyone is asking how to build a moat in the age of AI.
 
